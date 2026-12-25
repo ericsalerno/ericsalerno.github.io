@@ -1,53 +1,76 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
-        <title>Coder by day, coder by night - EricSalerno.com</title>
-        <meta name="title" content="Coder by day, coder by night" />
-        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-        <meta name="description" content="Eric Salerno, programmer, web developer, iOS app developer, gamer." />
-        <meta name="robots" content="noydir,noodp" />
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Eric Salerno - Web, App &amp; Game Developer</title>
+        <meta name="description" content="Eric Salerno is a web, app and game developer and the person behind Salerno Labs." />
         <link rel="canonical" href="https://www.ericsalerno.com/" />
 
-        <meta property="og:title" content="Coder by day, coder by night" />
-        <meta property="og:description" content="Eric Salerno, programmer, web developer, iOS app developer, gamer." />
+        <meta property="og:title" content="Eric Salerno - Web, App &amp; Game Developer" />
+        <meta property="og:description" content="Eric Salerno is a web, app and game developer and the person behind Salerno Labs." />
         <meta property="og:url" content="https://www.ericsalerno.com/" />
         <meta property="og:type" content="website" />
-        <link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon" />
+        <meta property="og:image" content="https://www.ericsalerno.com/images/profile.png" />
+        <link rel="icon" href="/images/favicon.ico" type="image/x-icon" />
 
-        <link href="/resources/base.css" type="text/css" rel="stylesheet" />
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Eric Salerno",
+            "url": "https://www.ericsalerno.com/",
+            "image": "https://www.ericsalerno.com/images/profile.png",
+            "jobTitle": "Web, app and game developer",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Salerno Labs LLC",
+                "url": "https://www.salernolabs.com/"
+            },
+            "sameAs": [
+                "https://github.com/ericsalerno",
+                "https://www.linkedin.com/in/ericsalernonyc",
+                "https://twitter.com/ericsalerno",
+                "https://ericsalerno.tumblr.com/"
+            ]
+        }
+        </script>
+
+        <!-- Not deferred: sets day/night before first paint -->
+        <script src="/resources/theme.js"></script>
+        <link href="/resources/base.css" rel="stylesheet" />
     </head>
     <body>
-        <div id="container">
-            <div class="home-tier">
-                <div class="home-body">
-                    <div class="home-body-left">
-                        <img src="/images/profile.png" alt="Eric Salerno at the Adoptapalooza in Bryant Park" />
-                    </div>
-                    <div class="home-body-right">
-                        <h1>Eric Salerno</h1>
-                        <h2>(Professional|Hobbyist|Freelance) (web|app|game) developer.</h2>
+        <main>
+            <img class="portrait" src="/images/profile.png" width="270" height="295" alt="Eric Salerno at the Adoptapalooza in Bryant Park" />
 
-                        <div class="social-links">
-                            <a href="http://github.com/ericsalerno" class="sprite social-github">GitHub ericsalerno</a>
-                            <a href="https://ericsalerno.tumblr.com/" class="sprite social-tumblr">Tumblr</a>
-                            <a href="http://twitter.com/ericsalerno" class="sprite social-twitter">Twitter @ericsalerno</a>
-                            <a href="http://www.linkedin.com/in/ericsalernonyc" class="sprite social-linkedin">LinkedIn @ericsalernonyc</a>
-                        </div>
+            <div class="intro">
+                <h1>Eric Salerno</h1>
+                <p class="motto">
+                    Coder by <button type="button" data-set-theme="day">day</button>,
+                    coder by <button type="button" data-set-theme="night">night</button>.
+                </p>
+                <p class="regex"><span><i>(</i>Professional<i>|</i><wbr />Hobbyist<i>|</i><wbr />Freelance<i>)</i></span> <span><i>(</i>web<i>|</i>app<i>|</i>game<i>)</i></span> developer<i>.</i></p>
 
-                        <a href="https://www.salernolabs.com/">
-                            <img src="/images/salernolabs2016.png" alt="Salerno Labs LLC" />
-                        </a>
-                    </div>
-                </div>
+                <ul class="links">
+                    <li><a href="https://github.com/ericsalerno">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/ericsalernonyc">LinkedIn</a></li>
+                    <li><a href="https://twitter.com/ericsalerno">Twitter</a></li>
+                    <li><a href="https://ericsalerno.tumblr.com/">Tumblr</a></li>
+                </ul>
+
+                <a class="labs" href="https://www.salernolabs.com/">
+                    <img src="/images/salernolabs2016.png" width="339" height="97" alt="Salerno Labs LLC" />
+                </a>
             </div>
-            <div class="home-tier">
-                <div class="home-footer">
-                    &copy;2020 Eric Salerno -
-                    <a href="https://www.salernolabs.com/privacy">Privacy Policy</a> - <a href="javascript:;" id="update-preferences">Update Preferences</a>
-                </div>
-            </div>
-        </div>
+        </main>
+
+        <footer>
+            <span>&copy;2026 Eric Salerno</span>
+            <a href="https://www.salernolabs.com/privacy">Privacy Policy</a>
+            <button type="button" id="update-preferences">Update Preferences</button>
+        </footer>
 
         <script
                 src="https://code.jquery.com/jquery-3.7.0.min.js"
@@ -57,8 +80,5 @@
         <script type="text/javascript" src="/resources/jquery.ihavecookies.min.js"></script>
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-L4Q3RWN7DP"></script>
         <script type="text/javascript" src="/resources/main.js"></script>
-        <!-- Google tag (gtag.js) -->
-        <script>
-        </script>
     </body>
 </html>
